@@ -9,6 +9,21 @@
 
 Hi, I'm Tri, a full-stack engineer in Ho Chi Minh City with 5+ years of experience building payments software at SendFX: micro-services, public APIs and web apps on AWS, Node.js, React and TypeScript.
 
+## 💸 Send Payments (SendFX): my main work
+
+<a href="https://www.sendpayments.com/"><img src="assets/send-payments.webp" alt="Send Payments, Full-Stack Engineer since March 2021: company valuation from 10M to 100M since I joined, 10,000+ users on the services I build and maintain, 30+ Partner API endpoints built, 20 hours a week of manual reporting work saved" width="100%"></a>
+
+An Australian payments company whose platform helps people transfer hundreds of millions around the world every year. I joined as a Junior Engineer in March 2021 and have been a Mid-level Full-Stack Engineer since December 2022.
+
+- **Partner API:** built 30+ endpoints for payments, trades, accounts and compliance, used by large partners including BoardRoom, Pay.com and PEXA.
+- **Payments and compliance integrations:** Currency Cloud, JPMorgan, Modern Treasury and FrankieOne (KYC).
+- **Infrastructure as code:** AWS stacks in CloudFormation across 3 accounts and 10+ per-developer environments.
+- **Compliance reporting:** worked on automating Australian IFTI reports, saving a team of 5 about 20 hours a week.
+- **Web apps:** the customer portal and customer hub, plus the admin dashboard used by about 50 employees.
+- **Built with:** TypeScript, React, Node.js, AWS, Serverless, PostgreSQL, DynamoDB, CircleCI and Jest.
+
+**[Visit Send Payments →](https://www.sendpayments.com/)** · **[See my full experience →](https://tranminhtri.dev/#experience)**
+
 ## 🛍️ KemPink: Sonny Angel store + CRM behind the scenes
 
 <a href="https://sonny-angel-hong-kem.vercel.app/"><img src="assets/kempink.webp" alt="KemPink store page with a grid of Sonny Angel figures" width="100%"></a>
