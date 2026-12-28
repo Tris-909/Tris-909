@@ -23,7 +23,7 @@ Hi, I'm Tri, a full-stack engineer in Ho Chi Minh City with 5+ years of experien
 
 ## 🎮 ZERO Sievert mods
 
-Four mods I design, code and maintain in my free time. **5,000+ downloads** on Nexus Mods. Click a picture to watch its demo.
+Four mods I design, code and maintain in my free time. **5,000+ downloads** on Nexus Mods. Click any picture to watch the demo.
 
 <table>
   <tr>
