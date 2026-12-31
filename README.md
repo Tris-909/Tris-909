@@ -28,7 +28,7 @@ An Australian payments company whose platform helps people transfer hundreds of 
 
 <a href="https://sonny-angel-hong-kem.vercel.app/"><img src="assets/kempink.webp" alt="KemPink store page with a grid of Sonny Angel figures" width="100%"></a>
 
-**$10,000+ USD in sales** taken through the site's PayPal checkout.
+**$15,000+ USD in sales** taken through the site's PayPal checkout.
 
 - **Storefront:** categories, guest cart, currency conversion and PayPal checkout.
 - **CRM:** products, customer inquiries and homepage content, with bulk edits and stock updates by voice command.
@@ -38,7 +38,7 @@ An Australian payments company whose platform helps people transfer hundreds of 
 
 ## 🎮 ZERO Sievert mods
 
-Four mods I design, code and maintain in my free time. **5,000+ downloads** on Nexus Mods. Click any picture to watch the demo.
+Four mods I design, code and maintain in my free time. **7,000+ downloads** on Nexus Mods. Click any picture to watch the demo.
 
 <table>
   <tr>
